@@ -8,7 +8,32 @@
 # Netlify form submissions go to lakeedgelabs@zohomail.com
 # (configure the notification email in the Netlify dashboard under Forms -> contact)
 
+[[redirects]][build]
+  command = "bun run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Netlify form submissions go to lakeedgelabs@zohomail.com
+# (configure the notification email in the Netlify dashboard under Forms -> contact)
+
 [[redirects]]
+  from = "/privacy"
+  to = "/privacy/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms"
+  to = "/terms/index.html"
+  status = 200
+
+# SPA fallback - serve index.html for all unmatched routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
   from = "/privacy"
   to = "/privacy/index.html"
   status = 200
