@@ -74,12 +74,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "LakeEdge Labs" },
       { name: "description", content: "LakeEdge Labs builds custom automated workflows for small businesses to save time and reduce errors." },
-      { name: "author", content: "Lovable" },
       { property: "og:title", content: "LakeEdge Labs" },
       { property: "og:description", content: "LakeEdge Labs builds custom automated workflows for small businesses to save time and reduce errors." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { property: "og:url", content: "https://joblander.me" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "LakeEdge Labs" },
       { name: "twitter:description", content: "LakeEdge Labs builds custom automated workflows for small businesses to save time and reduce errors." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/22a4c883-d062-495c-96fb-7420f00aaebd" },
@@ -103,6 +102,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script defer data-domain="joblander.me" src="https://plausible.io/js/script.js" />
       </head>
       <body>
         {children}
