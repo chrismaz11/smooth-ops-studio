@@ -1,12 +1,9 @@
 [build]
   command = "bun run build"
-  publish = ".output/public"
+  publish = "dist/client"
 
 [build.environment]
   NODE_VERSION = "20"
-
-[functions]
-  directory = ".output/server"
 
 [[redirects]]
   from = "/privacy"
@@ -16,11 +13,6 @@
 [[redirects]]
   from = "/terms"
   to = "/terms/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/api/*"
-  to = "/.netlify/functions/server"
   status = 200
 
 [[redirects]]
