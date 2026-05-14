@@ -1,12 +1,12 @@
 [build]
   command = "bun run build"
-  publish = "dist/client"
+  publish = ".output/public"
 
 [build.environment]
   NODE_VERSION = "20"
 
 # Netlify form submissions go to lakeedgelabs@zohomail.com
-# (configure the notification email in the Netlify dashboard under Forms → contact)
+# (configure the notification email in the Netlify dashboard under Forms -> contact)
 
 [[redirects]]
   from = "/privacy"
@@ -18,7 +18,7 @@
   to = "/terms/index.html"
   status = 200
 
-# SPA fallback — serve index.html for all unmatched routes
+# SPA fallback - serve index.html for all unmatched routes
 [[redirects]]
   from = "/*"
   to = "/index.html"
