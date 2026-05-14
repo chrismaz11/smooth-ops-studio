@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "How does pricing work?",
-    a: "Discovery-based. After the free 30-minute audit we send a fixed scope and price, usually between $1.5k–$8k for a first workflow depending on complexity. No retainer required.",
+    a: "Simple and transparent. Each service pack has a one-time setup fee ($299–$499) that covers build and launch, plus a monthly subscription ($199–$299/mo) to keep it running. Packs that send automated SMS or emails include cloud hosting in the monthly fee — no separate server bills. We send a fixed quote after your free audit so you know exactly what you're getting before you commit.",
   },
 ];
 

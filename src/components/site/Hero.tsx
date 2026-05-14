@@ -14,16 +14,16 @@ export function Hero() {
 
         <Reveal delay={80}>
           <h1 className="mt-6 font-display text-[clamp(2.6rem,6.4vw,5.5rem)] leading-[1.02] tracking-tight text-charcoal max-w-5xl">
-            Automate the busywork.
+            You started a business.
             <br />
-            <span className="italic text-teal-deep">Get back to business.</span>
+            <span className="italic text-teal-deep">Not a spreadsheet empire.</span>
           </h1>
         </Reveal>
 
         <Reveal delay={160}>
           <p className="mt-7 max-w-2xl text-lg text-charcoal/75 leading-relaxed">
-            LakeEdge Labs builds custom automated workflows for small businesses—so operations run
-            smoother, faster, and with fewer mistakes.
+            LakeEdge Labs automates bookings, reminders, and follow-up sequences for new Chicago
+            businesses — one-week setup, ready before your first rush.
           </p>
         </Reveal>
 
@@ -59,10 +59,10 @@ export function Hero() {
             <div className="relative rounded-[1.6rem] bg-card border hairline p-8 lg:p-10 shadow-[var(--shadow-soft)]">
               <div className="grid grid-cols-1 md:grid-cols-5 gap-4 items-stretch">
                 {[
-                  { t: "New lead", s: "Form submitted" },
-                  { t: "Validate", s: "Enrich + de-dupe" },
-                  { t: "CRM record", s: "Owner assigned" },
-                  { t: "Reminder", s: "Follow-up in 24h" },
+                  { t: "Customer books", s: "Online form" },
+                  { t: "Confirm", s: "SMS sent instantly" },
+                  { t: "Remind", s: "24h + 2h before" },
+                  { t: "Complete", s: "Review requested" },
                   { t: "Logged", s: "Weekly digest" },
                 ].map((n, i) => (
                   <div key={n.t} className="relative">
@@ -82,7 +82,7 @@ export function Hero() {
                 ))}
               </div>
               <div className="mt-6 flex items-center justify-between text-xs text-muted-foreground">
-                <span>Example: Lead intake → CRM → reminders</span>
+                <span>Example: Booking → SMS confirm → reminders → review</span>
                 <span className="inline-flex items-center gap-1.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-teal animate-pulse" />
                   Live workflow
